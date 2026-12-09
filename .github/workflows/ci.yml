@@ -41,8 +41,8 @@ jobs:
     strategy:
       matrix:
         distro:
-          - rockylinux9
-          - ubuntu2404
+          - rockylinux10
+          - ubuntu2604
 
     steps:
       - name: Check out the codebase.

@@ -46,7 +46,7 @@ HAProxy frontend configuration directives.
 haproxy_backend_name: 'habackend'
 haproxy_backend_mode: 'http'
 haproxy_backend_balance_method: 'roundrobin'
-haproxy_backend_httpchk: 'HEAD / HTTP/1.1\r\nHost:localhost'
+haproxy_backend_httpchk: 'HEAD / HTTP/1.1'
 ```
 
 HAProxy backend configuration directives.
